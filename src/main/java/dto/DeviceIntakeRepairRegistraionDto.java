@@ -2,7 +2,7 @@ package dto;
 
 import lombok.*;
 
-import java.util.Date;
+import java.time.LocalDate;
 @Getter
 @Setter
 @ToString
@@ -16,8 +16,8 @@ public class DeviceIntakeRepairRegistraionDto {
     private String model;
     private String serielNumber;
     private String faultreport;
-    private Date recievedDate;
-    private Date estimatedCompletionDate;
+    private LocalDate recievedDate;
+    private LocalDate estimatedCompletionDate;
     private String assignedTechnician;
 
 
