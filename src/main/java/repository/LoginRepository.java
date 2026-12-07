@@ -10,9 +10,12 @@ public class LoginRepository {
     Session session = HibernateUtil.getSession();
 
     public LoginEntity checkCredential(LoginDto loginDto){
-        String HQL = "FROM userAdmin WHERE username = :loginDto AND password = :loginDto";
-        LoginEntity loginEntity= (LoginEntity) session.createQuery(HQL, LoginEntity.class);
-        return loginEntity;
+        String HQL = "FROM LoginEntity WHERE userName = :userName AND password = :password";
+        return session.createQuery(HQL, LoginEntity.class)
+                .setParameter("userName",loginDto.getUserName())
+                .setParameter("password",loginDto.getPassword())
+                .uniqueResult();
+
 
     }
 }
