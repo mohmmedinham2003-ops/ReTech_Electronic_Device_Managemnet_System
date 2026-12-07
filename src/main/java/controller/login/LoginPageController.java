@@ -1,4 +1,4 @@
-package controller;
+package controller.login;
 
 import dto.LoginDto;
 import javafx.event.ActionEvent;
