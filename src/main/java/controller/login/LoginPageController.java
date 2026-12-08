@@ -1,5 +1,6 @@
-package controller;
+package controller.login;
 
+import controller.scene.SceneManager;
 import dto.LoginDto;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -32,24 +33,43 @@ public class LoginPageController {
 
     @FXML
     void btnLoginOnAction(ActionEvent event) {
+
         LoginDto loginDto = new LoginDto();
+
         loginDto.setUserName(txtUserName.getText());
         loginDto.setPassword(txtPassword.getText());
 
-        if(loginDto.getUserName() == null || loginDto.getPassword() == null){
-            new Alert(Alert.AlertType.WARNING,"pls fill the fields").show();
+        if (loginDto.getUserName().isEmpty()
+                || loginDto.getPassword().isEmpty()) {
+
+            new Alert(Alert.AlertType.WARNING,
+                    "Please fill all fields!").show();
+
+            return;
         }
-        try{
-            boolean isAdd = loginService.loginUser(loginDto);
-            if(isAdd){
-                new Alert(Alert.AlertType.CONFIRMATION,"Success!!!").show();
-            }
-            else {
-                new Alert(Alert.AlertType.ERROR,"failed to login!!!").show();
+
+        try {
+
+            boolean isLogin = loginService.loginUser(loginDto);
+
+            if (isLogin) {
+
+                new Alert(Alert.AlertType.CONFIRMATION,
+                        "Login Successful!").show();
+                SceneManager.switchPage("/view/main_dashboard_page.fxml");
+
+            } else {
+
+                new Alert(Alert.AlertType.ERROR,
+                        "Invalid username or password!").show();
             }
 
         } catch (Exception e) {
-            new Alert(Alert.AlertType.ERROR,"Something went wrong!!!").show();
+
+            e.printStackTrace();
+
+            new Alert(Alert.AlertType.ERROR,
+                    "Something went wrong!").show();
         }
     }
 
