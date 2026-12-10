@@ -1,16 +1,9 @@
 
-/* ==============================
-   MAIN CONTAINER
-============================== */
 
 .main-container {
     -fx-background-color: #F3F6FA;
     -fx-font-family: "Arial";
 }
-
-/* ==============================
-   HEADER
-============================== */
 
 .header {
     -fx-background-color: #2878B5;
@@ -22,9 +15,6 @@
     -fx-font-weight: bold;
 }
 
-/* ==============================
-   FORM CONTAINER
-============================== */
 
 .form-container {
     -fx-background-color: white;
@@ -34,9 +24,6 @@
     -fx-padding: 12px;
 }
 
-/* ==============================
-   LABELS
-============================== */
 
 .field-label {
     -fx-fill: #344054;
@@ -44,9 +31,6 @@
     -fx-font-weight: bold;
 }
 
-/* ==============================
-   TEXT FIELDS
-============================== */
 
 .input-field {
     -fx-background-color: #F8FAFC;
@@ -68,9 +52,6 @@
     -fx-fill: #98A2B3;
 }
 
-/* ==============================
-   COMMON BUTTON STYLE
-============================== */
 
 .button {
     -fx-cursor: hand;
@@ -91,7 +72,7 @@
     -fx-background-color: #D2DCE8;
 }
 
-/* ADD BUTTON */
+
 
 .add-button {
     -fx-background-color: #16A36A;
@@ -102,7 +83,6 @@
     -fx-background-color: #128653;
 }
 
-/* UPDATE BUTTON */
 
 .update-button {
     -fx-background-color: #2878B5;
@@ -113,7 +93,6 @@
     -fx-background-color: #1D6094;
 }
 
-/* DELETE BUTTON */
 
 .delete-button {
     -fx-background-color: #DC4545;
@@ -124,9 +103,6 @@
     -fx-background-color: #B83232;
 }
 
-/* ==============================
-   TABLE VIEW
-============================== */
 
 .customer-table {
     -fx-background-color: white;
@@ -136,7 +112,6 @@
     -fx-table-cell-border-color: #EDF0F5;
 }
 
-/* TABLE HEADER */
 
 .customer-table .column-header-background {
     -fx-background-color: #2878B5;
@@ -154,7 +129,6 @@
     -fx-font-weight: bold;
 }
 
-/* TABLE ROWS */
 
 .customer-table .table-row-cell {
     -fx-background-color: white;
@@ -179,14 +153,12 @@
     -fx-alignment: CENTER_LEFT;
 }
 
-/* EMPTY TABLE */
 
 .customer-table .placeholder .label {
     -fx-text-fill: #98A2B3;
     -fx-font-size: 13px;
 }
 
-/* SCROLL BAR */
 
 .customer-table .scroll-bar:vertical,
 .customer-table .scroll-bar:horizontal {
