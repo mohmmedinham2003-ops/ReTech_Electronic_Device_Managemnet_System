@@ -41,33 +41,20 @@ public class LoginPageController {
 
         if (loginDto.getUserName().isEmpty()
                 || loginDto.getPassword().isEmpty()) {
-
-            new Alert(Alert.AlertType.WARNING,
-                    "Please fill all fields!").show();
+            new Alert(Alert.AlertType.WARNING, "Please fill all fields!").show();
         }
-
         try {
-
             boolean isLogin = loginService.loginUser(loginDto);
-
             if (isLogin) {
-
-                new Alert(Alert.AlertType.CONFIRMATION,
-                        "Login Successful!").show();
+                new Alert(Alert.AlertType.CONFIRMATION, "Login Successful!").show();
                 SceneManager.switchPage("/view/customer_page.fxml");
-
             } else {
-
-                new Alert(Alert.AlertType.ERROR,
-                        "Invalid username or password!").show();
+                new Alert(Alert.AlertType.ERROR, "Invalid username or password!").show();
             }
 
         } catch (Exception e) {
-
             e.printStackTrace();
-
-            new Alert(Alert.AlertType.ERROR,
-                    "Something went wrong!").show();
+            new Alert(Alert.AlertType.ERROR, "Something went wrong!").show();
         }
     }
 
