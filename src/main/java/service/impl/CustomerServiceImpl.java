@@ -1,6 +1,7 @@
 package service.impl;
 
 import dto.CustomerDto;
+import entity.CustomerEntity;
 import repository.CustomerRepository;
 import service.CustomerService;
 
@@ -9,7 +10,7 @@ public class CustomerServiceImpl implements CustomerService {
 
     @Override
     public boolean addCustomer(CustomerDto customerDto) {
-
-        return false;
+            CustomerEntity customerEntity = customerRepository.addCustomerToDb(customerDto);
+        return customerEntity != null;
     }
 }

@@ -42,7 +42,16 @@ public class CustomerPageController {
         customerDto.getAddress() == null || customerDto.getAddress().trim().isEmpty()){
             new Alert(Alert.AlertType.WARNING,"please fill all!!!").show();
         }
-        boolean isAdd = customerService.addCustomer(customerDto);
+        try {
+            boolean isAdd = customerService.addCustomer(customerDto);
+            if (isAdd){
+                new Alert(Alert.AlertType.CONFIRMATION,"added successfully!!!").show();
+            }else {
+                new Alert(Alert.AlertType.ERROR,"incorrect!!!").show();
+            }
+        } catch (Exception e) {
+            new Alert(Alert.AlertType.ERROR,"error!!!!").show();
+        }
 
     }
 

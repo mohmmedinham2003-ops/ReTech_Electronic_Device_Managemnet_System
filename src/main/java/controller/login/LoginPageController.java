@@ -54,7 +54,7 @@ public class LoginPageController {
 
                 new Alert(Alert.AlertType.CONFIRMATION,
                         "Login Successful!").show();
-                SceneManager.switchPage("/view/main_dashboard_page.fxml");
+                SceneManager.switchPage("/view/customer_page.fxml");
 
             } else {
 
