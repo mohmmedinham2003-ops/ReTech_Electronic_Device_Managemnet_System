@@ -1,5 +1,6 @@
 package controller.customer;
 
+import dto.CustomerDto;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.TableView;
@@ -24,12 +25,22 @@ public class CustomerPageController {
 
     @FXML
     void btnAddOnAction(ActionEvent event) {
+        CustomerDto customerDto = new CustomerDto();
+
+        customerDto.setFullName(txtFullName.getText());
+        customerDto.setEmail(txtEmail.getText());
+        customerDto.setPhoneNumber(txtPhoneNumber.getText());
+        customerDto.setAddress(txtAddress.getText());
+
 
     }
 
     @FXML
     void btnClearOnAction(ActionEvent event) {
-
+        txtFullName.clear();
+        txtEmail.clear();
+        txtPhoneNumber.clear();
+        txtAddress.clear();
     }
 
     @FXML

@@ -44,8 +44,6 @@ public class LoginPageController {
 
             new Alert(Alert.AlertType.WARNING,
                     "Please fill all fields!").show();
-
-            return;
         }
 
         try {
