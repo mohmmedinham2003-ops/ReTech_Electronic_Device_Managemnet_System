@@ -3,10 +3,14 @@ package controller.customer;
 import dto.CustomerDto;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
+import service.CustomerService;
+import service.impl.CustomerServiceImpl;
 
 public class CustomerPageController {
+    CustomerService customerService = new CustomerServiceImpl();
 
     @FXML
     private TableView<?> tblCustomer;
@@ -32,6 +36,13 @@ public class CustomerPageController {
         customerDto.setPhoneNumber(txtPhoneNumber.getText());
         customerDto.setAddress(txtAddress.getText());
 
+        if (customerDto.getFullName() == null || customerDto.getFullName().trim().isEmpty() ||
+                customerDto.getEmail() == null || customerDto.getEmail().trim().isEmpty() ||
+        customerDto.getPhoneNumber() == null || customerDto.getPhoneNumber().trim().isEmpty()||
+        customerDto.getAddress() == null || customerDto.getAddress().trim().isEmpty()){
+            new Alert(Alert.AlertType.WARNING,"please fill all!!!").show();
+        }
+        boolean isAdd = customerService.addCustomer(customerDto);
 
     }
 
