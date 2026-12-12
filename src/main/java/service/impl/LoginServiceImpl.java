@@ -11,7 +11,6 @@ public class LoginServiceImpl implements LoginService {
     @Override
     public boolean loginUser(LoginDto loginDto) {
         LoginEntity loginEntity = loginRepository.checkCredential(loginDto);
-
         return loginEntity != null;
     }
 }

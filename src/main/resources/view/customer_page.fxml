@@ -7,20 +7,24 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.customer.CustomerPageController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../CSS/customer_page.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.customer.CustomerPageController">
    <children>
       <AnchorPane prefHeight="400.0" prefWidth="732.0">
          <children>
-            <Text fill="#633772" layoutX="130.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Management Page" wrappingWidth="356.5234375">
-               <font>
-                  <Font size="25.0" />
-               </font>
-            </Text>
+            <Pane layoutX="-2.0" layoutY="-4.0" prefHeight="64.0" prefWidth="732.0" style="-fx-background-color: #83D7EA;">
+               <children>
+                  <Text fill="#633772" layoutX="188.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Management Page" wrappingWidth="356.5234375">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Text>
+               </children>
+            </Pane>
             <TableView fx:id="tblCustomer" layoutX="334.0" layoutY="75.0" prefHeight="311.0" prefWidth="380.0">
               <columns>
                 <TableColumn prefWidth="75.0" text="ID" />

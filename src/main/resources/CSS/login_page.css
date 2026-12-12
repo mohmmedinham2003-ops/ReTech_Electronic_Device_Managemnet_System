@@ -1,0 +1,73 @@
+
+.login-background {
+    -fx-background-color: #F3F6FA;
+    -fx-font-family: "Arial";
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+    -fx-border-color: #E1E7EF;
+    -fx-padding: 25px;
+}
+
+.login-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2878B5;
+}
+
+.login-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #98A2B3;
+}
+
+.field-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #344054;
+}
+
+.login-input {
+    -fx-background-color: #F8FAFC;
+    -fx-border-color: #D0D5DD;
+    -fx-border-radius: 7px;
+    -fx-background-radius: 7px;
+    -fx-padding: 9px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #344054;
+}
+
+.login-input:focused {
+    -fx-background-color: white;
+    -fx-border-color: #2878B5;
+    -fx-border-width: 1.5px;
+}
+
+
+.login-button {
+    -fx-background-color: #2878B5;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-cursor: hand;
+}
+
+.login-button:hover {
+    -fx-background-color: #1D6094;
+}
+
+.clear-button {
+    -fx-background-color: #E9EEF5;
+    -fx-text-fill: #344054;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-cursor: hand;
+}
+
+.clear-button:hover {
+    -fx-background-color: #D5DEE9;
+}

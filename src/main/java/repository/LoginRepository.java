@@ -16,6 +16,5 @@ public class LoginRepository {
                 .setParameter("password",loginDto.getPassword())
                 .uniqueResult();
 
-
     }
 }

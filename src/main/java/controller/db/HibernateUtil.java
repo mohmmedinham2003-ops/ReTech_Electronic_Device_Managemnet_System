@@ -1,5 +1,6 @@
 package controller.db;
 
+import entity.CustomerEntity;
 import entity.LoginEntity;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
@@ -11,7 +12,8 @@ public class HibernateUtil {
 
     private HibernateUtil(){
         Configuration configure = new Configuration().configure()
-                .addAnnotatedClass(LoginEntity.class);
+                .addAnnotatedClass(LoginEntity.class)
+                .addAnnotatedClass(CustomerEntity.class);
         SessionFactory sessionFactory = configure.buildSessionFactory();
         session = sessionFactory.openSession();
     }
