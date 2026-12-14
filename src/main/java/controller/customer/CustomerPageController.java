@@ -99,6 +99,13 @@ public class CustomerPageController implements Initializable {
     public void initialize(URL url, ResourceBundle resourceBundle) {
         colCustomerId.setCellValueFactory(cell ->
                 new SimpleStringProperty(cell.getValue().getOrDefault("id","")));
-        colFullName.setCellValueFactory();
+        colFullName.setCellValueFactory(cell ->
+                new SimpleStringProperty(cell.getValue().getOrDefault("fullName","")));
+        colEmail.setCellValueFactory(cell ->
+                new SimpleStringProperty(cell.getValue().getOrDefault("email","")));
+        colPhoneNumber.setCellValueFactory(cell ->
+                new SimpleStringProperty(cell.getValue().getOrDefault("phoneNumber","")));
+        colAddress.setCellValueFactory(cell ->
+                new SimpleStringProperty(cell.getValue().getOrDefault("address","")));
     }
 }
