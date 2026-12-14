@@ -116,7 +116,7 @@ public class CustomerPageController implements Initializable {
         tblCustomer.getSelectionModel().selectedItemProperty().addListener((
                 observable,oldValue,newValue) -> {
                     if (newValue != null){
-                        txtFullName.setText(newValue.get("id"));
+                        txtFullName.setText(newValue.get("fullName"));
                         txtEmail.setText(newValue.get("email"));
                         txtPhoneNumber.setText(newValue.get("phoneNumber"));
                         txtAddress.setText(newValue.get("address"));
