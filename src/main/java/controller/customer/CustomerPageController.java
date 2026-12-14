@@ -113,5 +113,14 @@ public class CustomerPageController implements Initializable {
         initializableColumn();
         tblCustomer.setItems(customerService.loadtoTable());
 
+        tblCustomer.getSelectionModel().selectedItemProperty().addListener((
+                observable,oldValue,newValue) -> {
+                    if (newValue != null){
+                        txtFullName.setText(newValue.get("id"));
+                        txtEmail.setText(newValue.get("email"));
+                        txtPhoneNumber.setText(newValue.get("phoneNumber"));
+                        txtAddress.setText(newValue.get("address"));
+                    }
+                });
     }
 }
