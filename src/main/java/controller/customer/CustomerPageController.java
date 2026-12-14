@@ -1,19 +1,41 @@
 package controller.customer;
 
 import dto.CustomerDto;
+import javafx.beans.property.SimpleStringProperty;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.fxml.Initializable;
 import javafx.scene.control.Alert;
+import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 import service.CustomerService;
 import service.impl.CustomerServiceImpl;
 
-public class CustomerPageController {
+import java.net.URL;
+import java.util.Map;
+import java.util.ResourceBundle;
+
+public class CustomerPageController implements Initializable {
     CustomerService customerService = new CustomerServiceImpl();
 
     @FXML
-    private TableView<?> tblCustomer;
+    private TableColumn<Map<String, String>,String> colAddress;
+
+    @FXML
+    private TableColumn<Map<String, String>,String> colCustomerId;
+
+    @FXML
+    private TableColumn<Map<String, String>,String> colEmail;
+
+    @FXML
+    private TableColumn<Map<String, String>,String> colFullName;
+
+    @FXML
+    private TableColumn<Map<String, String>,String> colPhoneNumber;
+
+    @FXML
+    private TableView<Map<String, String>> tblCustomer;
 
     @FXML
     private TextField txtAddress;
@@ -73,4 +95,10 @@ public class CustomerPageController {
 
     }
 
+    @Override
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        colCustomerId.setCellValueFactory(cell ->
+                new SimpleStringProperty(cell.getValue().getOrDefault("id","")));
+        colFullName.setCellValueFactory();
+    }
 }
