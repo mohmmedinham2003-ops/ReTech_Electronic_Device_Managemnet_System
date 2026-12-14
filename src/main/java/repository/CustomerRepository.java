@@ -3,8 +3,11 @@ package repository;
 import controller.db.HibernateUtil;
 import dto.CustomerDto;
 import entity.CustomerEntity;
+import javafx.collections.ObservableList;
 import org.hibernate.Session;
 import org.hibernate.Transaction;
+
+import java.util.Map;
 
 public class CustomerRepository {
     Session session = HibernateUtil.getSession();
@@ -23,5 +26,9 @@ public class CustomerRepository {
         transaction.commit();
 
         return customerEntity;
+    }
+
+    public ObservableList<Map<String, String>> loadCusToTable() {
+
     }
 }

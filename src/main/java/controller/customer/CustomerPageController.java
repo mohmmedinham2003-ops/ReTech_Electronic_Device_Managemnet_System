@@ -95,8 +95,7 @@ public class CustomerPageController implements Initializable {
 
     }
 
-    @Override
-    public void initialize(URL url, ResourceBundle resourceBundle) {
+    public void initializableColumn(){
         colCustomerId.setCellValueFactory(cell ->
                 new SimpleStringProperty(cell.getValue().getOrDefault("id","")));
         colFullName.setCellValueFactory(cell ->
@@ -107,5 +106,12 @@ public class CustomerPageController implements Initializable {
                 new SimpleStringProperty(cell.getValue().getOrDefault("phoneNumber","")));
         colAddress.setCellValueFactory(cell ->
                 new SimpleStringProperty(cell.getValue().getOrDefault("address","")));
+    }
+
+    @Override
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        initializableColumn();
+        tblCustomer.setItems(customerService.loadtoTable());
+
     }
 }
