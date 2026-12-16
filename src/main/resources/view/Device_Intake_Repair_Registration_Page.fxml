@@ -13,11 +13,11 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="525.0" prefWidth="579.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane prefHeight="525.0" prefWidth="579.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DeviceIntakeRepairRegistration.DeviceIntakeRepairRegPageController">
    <children>
       <Pane layoutX="-2.0" layoutY="-4.0" prefHeight="64.0" prefWidth="586.0" style="-fx-background-color: #83D7EA;">
          <children>
-            <Text fill="#633772" layoutX="188.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Management Page" wrappingWidth="356.5234375">
+            <Text fill="#633772" layoutX="150.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Repair Register Page" wrappingWidth="286.5234375">
                <font>
                   <Font size="25.0" />
                </font>
@@ -32,15 +32,14 @@
          <rowConstraints>
             <RowConstraints maxHeight="50.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
             <RowConstraints maxHeight="92.0" minHeight="8.0" prefHeight="34.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="194.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="31.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="67.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="34.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="194.0" minHeight="10.0" prefHeight="36.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="33.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="33.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="45.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="35.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
             <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="41.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="42.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
-            <RowConstraints maxHeight="200.0" minHeight="10.0" prefHeight="40.0" vgrow="SOMETIMES" />
          </rowConstraints>
          <children>
             <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Repair Id" wrappingWidth="109.13671875" />
@@ -50,25 +49,23 @@
             <TextField fx:id="txtRepairId" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" />
             <ComboBox fx:id="cmbCustomerName" prefHeight="25.0" prefWidth="204.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
             <ComboBox fx:id="cmbDeviceType" prefHeight="25.0" prefWidth="201.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-            <ComboBox fx:id="cmbCustomerName2" prefHeight="25.0" prefWidth="205.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <ComboBox fx:id="cmbBrand" prefHeight="25.0" prefWidth="205.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
             <Text layoutX="10.0" layoutY="102.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Seriel Number:" wrappingWidth="109.13671875" GridPane.rowIndex="4" />
             <Text layoutX="10.0" layoutY="170.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Reported Fault:" wrappingWidth="109.13671875" GridPane.rowIndex="5" />
             <Text layoutX="10.0" layoutY="194.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Recieved date:" wrappingWidth="109.13671875" GridPane.rowIndex="6" />
             <Text layoutX="10.0" layoutY="220.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Estimated Completion Date:" wrappingWidth="154.13671875" GridPane.rowIndex="7" />
             <Text layoutX="10.0" layoutY="252.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Assigned Technician:" wrappingWidth="146.13671875" GridPane.rowIndex="8" />
             <Text layoutX="10.0" layoutY="284.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Service Charge:" wrappingWidth="109.13671875" GridPane.rowIndex="9" />
-            <TextField fx:id="txtRepairId11" layoutX="10.0" layoutY="16.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
-            <DatePicker prefHeight="25.0" prefWidth="186.0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
-            <DatePicker layoutX="158.0" layoutY="228.0" prefHeight="25.0" prefWidth="186.0" GridPane.columnIndex="1" GridPane.rowIndex="7" />
-            <TextField fx:id="txtRepairId112" layoutX="158.0" layoutY="152.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="8" />
-            <TextField fx:id="txtRepairId1121" layoutX="158.0" layoutY="291.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="9" />
-            <TextArea prefHeight="26.0" prefWidth="183.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
-            <Text layoutX="10.0" layoutY="121.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status:" wrappingWidth="109.13671875" GridPane.rowIndex="10" />
-            <ComboBox fx:id="cmbCustomerName21" layoutX="168.0" layoutY="104.0" prefHeight="25.0" prefWidth="205.0" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+            <TextField fx:id="txtSerielNumber" layoutX="10.0" layoutY="16.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <DatePicker fx:id="dtpRecievedDate" prefHeight="25.0" prefWidth="186.0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            <DatePicker fx:id="dtpCompletionDate" layoutX="158.0" layoutY="228.0" prefHeight="25.0" prefWidth="186.0" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            <TextField fx:id="txtTechnician" layoutX="158.0" layoutY="152.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+            <TextField fx:id="txtServiceCharge" layoutX="158.0" layoutY="291.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+            <TextArea fx:id="txtRepairFault" prefHeight="26.0" prefWidth="183.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
          </children>
       </GridPane>
       <Button layoutX="42.0" layoutY="486.0" mnemonicParsing="false" onAction="#btnClearOnAction" text="Clear" />
-      <Button layoutX="314.0" layoutY="486.0" mnemonicParsing="false" onAction="#btnAddOnAction" text="Register Repair" />
+      <Button layoutX="314.0" layoutY="486.0" mnemonicParsing="false" onAction="#btnRegisterRepairOnAction" text="Register Repair" />
       <Button layoutX="399.0" layoutY="74.0" mnemonicParsing="false" onAction="#btnUpdateOnAction" text="Auto Generate Id" />
    </children>
 </AnchorPane>
