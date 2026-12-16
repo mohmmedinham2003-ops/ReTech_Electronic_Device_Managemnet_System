@@ -66,6 +66,6 @@
       </GridPane>
       <Button layoutX="42.0" layoutY="486.0" mnemonicParsing="false" onAction="#btnClearOnAction" text="Clear" />
       <Button layoutX="314.0" layoutY="486.0" mnemonicParsing="false" onAction="#btnRegisterRepairOnAction" text="Register Repair" />
-      <Button layoutX="399.0" layoutY="74.0" mnemonicParsing="false" onAction="#btnUpdateOnAction" text="Auto Generate Id" />
+      <Button layoutX="399.0" layoutY="74.0" mnemonicParsing="false" onAction="#btnAuoGenerateOnAction" text="Auto Generate Id" />
    </children>
 </AnchorPane>
