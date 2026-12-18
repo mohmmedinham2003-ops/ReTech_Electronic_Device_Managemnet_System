@@ -1,0 +1,148 @@
+
+/* Main Background */
+.root {
+    -fx-background-color: #F4F7FB;
+    -fx-font-family: "Arial";
+}
+
+/* Header */
+.header {
+    -fx-background-color: #83D7EA;
+}
+
+.title {
+    -fx-fill: #263B50;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+/* Labels */
+.text {
+    -fx-fill: #34495E;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* TextFields */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #D5DEE8;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused {
+    -fx-border-color: #3498DB;
+    -fx-border-width: 1.5px;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #D5DEE8;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-font-size: 13px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #3498DB;
+}
+
+/* TableView */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #DCE4EC;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #D9F0F7;
+}
+
+.table-view .column-header {
+    -fx-background-color: #D9F0F7;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #263B50;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.table-view .table-cell {
+    -fx-padding: 9px;
+    -fx-font-size: 12px;
+    -fx-text-fill: #34495E;
+    -fx-border-color: transparent transparent #EDF1F5 transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #F8FBFD;
+}
+
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #BDEAF5;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #263B50;
+}
+
+/* General Buttons */
+.button {
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 8px 18px;
+}
+
+/* Add Button */
+.add-button {
+    -fx-background-color: #27AE60;
+    -fx-text-fill: white;
+}
+
+.add-button:hover {
+    -fx-background-color: #219150;
+}
+
+/* Delete Button */
+.delete-button {
+    -fx-background-color: #E74C3C;
+    -fx-text-fill: white;
+}
+
+.delete-button:hover {
+    -fx-background-color: #C0392B;
+}
+
+/* Clear Button */
+.clear-button {
+    -fx-background-color: #7F8C8D;
+    -fx-text-fill: white;
+}
+
+.clear-button:hover {
+    -fx-background-color: #626F70;
+}
+
+/* Auto Generate Button */
+.generate-button {
+    -fx-background-color: #3498DB;
+    -fx-text-fill: white;
+}
+
+.generate-button:hover {
+    -fx-background-color: #247DB5;
+}

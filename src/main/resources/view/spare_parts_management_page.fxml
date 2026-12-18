@@ -13,8 +13,7 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="452.0" prefWidth="1119.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.spareParts.SparePartsManagementPageController">
+<AnchorPane prefHeight="452.0" prefWidth="1119.0" stylesheets="@../CSS/spare_parts_management_page.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.spareParts.SparePartsManagementPageController">
    <children>
       <TableView fx:id="tblSparePartsManagement" layoutX="497.0" layoutY="111.0" prefHeight="325.0" prefWidth="601.0">
          <columns>
@@ -54,10 +53,10 @@
             <TextField fx:id="txtCompatibilityDevices" layoutX="129.0" layoutY="71.0" prefHeight="25.0" prefWidth="30.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
          </children>
       </GridPane>
-      <Button layoutX="332.0" layoutY="120.0" mnemonicParsing="false" onAction="#btnAutoGenerateOnAction" prefHeight="25.0" prefWidth="109.0" text="Auto Generate Id" />
+      <Button layoutX="332.0" layoutY="120.0" mnemonicParsing="false" onAction="#btnAutoGenerateOnAction" prefHeight="32.0" prefWidth="153.0" text="Auto Generate Id" />
       <Pane layoutY="-1.0" prefHeight="71.0" prefWidth="1119.0" style="-fx-background-color: #83D7EA;">
          <children>
-            <Text fill="#633772" layoutX="330.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Spare Parts Managemnt" wrappingWidth="286.5234375">
+            <Text fill="#633772" layoutX="375.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Spare Parts Managemnt" wrappingWidth="286.5234375">
                <font>
                   <Font size="25.0" />
                </font>
