@@ -1,0 +1,102 @@
+
+/* Main Background */
+.root {
+    -fx-background-color: #F4F7FA;
+    -fx-font-family: "Arial";
+}
+
+/* Header */
+.pane {
+    -fx-background-color: #83D7EA;
+}
+
+/* Labels and Text */
+.text {
+    -fx-fill: #333333;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Page Title */
+.pane .text {
+    -fx-fill: #633772;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+/* Text Fields */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #B8C9D6;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 7px;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused {
+    -fx-border-color: #3498DB;
+    -fx-border-width: 1.5px;
+}
+
+/* Combo Boxes */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #B8C9D6;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 13px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #3498DB;
+}
+
+/* Date Pickers */
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #B8C9D6;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 13px;
+}
+
+.date-picker:focused {
+    -fx-border-color: #3498DB;
+}
+
+/* Text Area */
+.text-area {
+    -fx-background-color: white;
+    -fx-border-color: #B8C9D6;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-font-size: 13px;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+}
+
+.text-area:focused {
+    -fx-border-color: #3498DB;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #633772;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 16px;
+}
+
+.button:hover {
+    -fx-background-color: #80519A;
+}
+
+.button:pressed {
+    -fx-background-color: #4B2859;
+}
