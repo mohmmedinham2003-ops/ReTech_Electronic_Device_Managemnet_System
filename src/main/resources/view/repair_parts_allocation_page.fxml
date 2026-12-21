@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="752.0" prefWidth="706.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.repairPartsAllocation.RepairPartsAllocationPageController ">
+   <children>
+      <Pane layoutY="-5.0" prefHeight="85.0" prefWidth="706.0" style="-fx-background-color: #83D7EA;">
+         <children>
+            <Text fill="#633772" layoutX="206.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Repair Management Page" wrappingWidth="318.5234375">
+               <font>
+                  <Font name="System Bold" size="25.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <TableView fx:id="tblAllocatedSpare" layoutX="62.0" layoutY="447.0" prefHeight="146.0" prefWidth="601.0">
+         <columns>
+            <TableColumn fx:id="colRepairId" prefWidth="142.0" text="Part Id" />
+            <TableColumn fx:id="colCustomerName" prefWidth="145.0" text="Part Name" />
+            <TableColumn fx:id="colDevice" prefWidth="58.0" text="Qty" />
+            <TableColumn fx:id="colTechnician" prefWidth="104.0" text="Unit Price" />
+            <TableColumn fx:id="colRevievedDate" prefWidth="151.0" text="Total" />
+         </columns>
+      </TableView>
+      <Line endX="598.0" endY="-7.0" layoutX="101.0" layoutY="214.0" startX="-89.0" startY="-7.0" />
+      <Line endX="598.0" endY="-15.0" layoutX="101.0" layoutY="654.0" startX="-93.0" startY="-15.0" />
+      <Label layoutX="34.0" layoutY="93.0" text="Repair Details">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerName" layoutX="431.0" layoutY="156.0" prefHeight="27.0" prefWidth="202.0" />
+      <ComboBox fx:id="cmbRepairId" layoutX="32.0" layoutY="157.0" prefHeight="25.0" prefWidth="269.0" />
+      <Label layoutX="34.0" layoutY="127.0" text="Select Repair">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="436.0" layoutY="127.0" text="Customer">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="cmbPartName" layoutX="33.0" layoutY="285.0" prefHeight="25.0" prefWidth="269.0" />
+      <Label layoutX="35.0" layoutY="255.0" text="Select Spare Part">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerName1" layoutX="431.0" layoutY="349.0" prefHeight="27.0" prefWidth="236.0" />
+      <Label layoutX="436.0" layoutY="320.0" text="Requested Quantity">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerName11" layoutX="431.0" layoutY="274.0" prefHeight="27.0" prefWidth="236.0" />
+      <Label layoutX="436.0" layoutY="245.0" text="Available Stock">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerName111" layoutX="33.0" layoutY="348.0" prefHeight="27.0" prefWidth="269.0" />
+      <Label layoutX="38.0" layoutY="319.0" text="Unit Price">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Button layoutX="532.0" layoutY="604.0" mnemonicParsing="false" onAction="#btnRemoveSelectOnAction" style="-fx-background-color: #E00000;" text="Remove Selected Part" />
+      <Label layoutX="35.0" layoutY="401.0" text="Allocated Spare Parts">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="32.0" layoutY="218.0" text="Spare Parts Selection">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Line endX="598.0" endY="-15.0" layoutX="101.0" layoutY="414.0" startX="-93.0" startY="-15.0" />
+      <Label layoutX="45.0" layoutY="641.0" text="Total Spare Cost">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="131.0" layoutY="682.0" mnemonicParsing="false" onAction="#btnConfirmAllocation" prefHeight="48.0" prefWidth="450.0" style="-fx-background-color: #39AC00;" text="Confirm Allocation">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblTotal" layoutX="534.0" layoutY="647.0" prefHeight="25.0" prefWidth="141.0" text="RS.">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
