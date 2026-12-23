@@ -9,15 +9,17 @@
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.shape.Line?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="919.0" prefWidth="677.0" style="-fx-background-color: #F7D6D0;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.reportPage.ReportPageController">
+<AnchorPane prefHeight="919.0" prefWidth="857.0" style="-fx-background-color: #F7D6D0;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.reportPage.ReportPageController">
    <children>
-      <Pane layoutX="31.0" layoutY="133.0" prefHeight="58.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
+      <Pane layoutX="231.0" layoutY="133.0" prefHeight="58.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
          <children>
             <Label layoutX="12.0" layoutY="5.0" text="From Date">
                <font>
@@ -27,16 +29,16 @@
             <DatePicker fx:id="dtpFromDate" layoutX="6.0" layoutY="29.0" />
          </children>
       </Pane>
-      <Pane layoutX="-7.0" layoutY="-2.0" prefHeight="87.0" prefWidth="684.0" style="-fx-background-color: #83D7EA;">
+      <Pane layoutX="-7.0" layoutY="-2.0" prefHeight="87.0" prefWidth="879.0" style="-fx-background-color: #83D7EA;">
          <children>
-            <Text fill="#633772" layoutX="206.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report Dashboard" wrappingWidth="318.5234375">
+            <Text fill="#633772" layoutX="296.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Report Dashboard" wrappingWidth="318.5234375">
                <font>
                   <Font name="System Bold" size="25.0" />
                </font>
             </Text>
          </children>
       </Pane>
-      <Pane layoutX="403.0" layoutY="133.0" prefHeight="58.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
+      <Pane layoutX="603.0" layoutY="133.0" prefHeight="58.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
          <children>
             <Label layoutX="12.0" layoutY="5.0" text="To Date">
                <font>
@@ -46,19 +48,19 @@
             <DatePicker fx:id="dtpToDate" layoutX="6.0" layoutY="29.0" />
          </children>
       </Pane>
-      <Button layoutX="46.0" layoutY="205.0" mnemonicParsing="false" onAction="#btniewetailOnAction" prefHeight="33.0" prefWidth="568.0" style="-fx-background-color: #4688BD;" text="View Details" />
-      <Line endX="561.0" endY="-7.0" layoutX="104.0" layoutY="263.0" startX="-89.0" startY="-7.0" />
-      <Label layoutX="41.0" layoutY="99.0" text="Dare Range">
+      <Button layoutX="246.0" layoutY="205.0" mnemonicParsing="false" onAction="#btniewetailOnAction" prefHeight="33.0" prefWidth="568.0" style="-fx-background-color: #4688BD;" text="View Details" />
+      <Line endX="561.0" endY="-7.0" layoutX="304.0" layoutY="263.0" startX="-89.0" startY="-7.0" />
+      <Label layoutX="241.0" layoutY="99.0" text="Dare Range">
          <font>
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <Label layoutX="41.0" layoutY="267.0" text="Revenue Summary">
+      <Label layoutX="251.0" layoutY="267.0" text="Revenue Summary">
          <font>
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <Pane layoutX="23.0" layoutY="294.0" prefHeight="77.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
+      <Pane layoutX="233.0" layoutY="294.0" prefHeight="77.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
          <children>
             <Label layoutX="22.0" layoutY="5.0" text="Completed Repair">
                <font>
@@ -72,7 +74,7 @@
             </Label>
          </children>
       </Pane>
-      <Pane layoutX="395.0" layoutY="294.0" prefHeight="77.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
+      <Pane layoutX="605.0" layoutY="294.0" prefHeight="77.0" prefWidth="242.0" style="-fx-background-color: #FFF9F2;">
          <children>
             <Label layoutX="12.0" layoutY="5.0" text="Total revenue">
                <font>
@@ -81,12 +83,12 @@
             </Label>
          </children>
       </Pane>
-      <Label layoutX="41.0" layoutY="393.0" text="Repair Count By Status">
+      <Label layoutX="251.0" layoutY="393.0" text="Repair Count By Status">
          <font>
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <BarChart fx:id="barChartepairCount" layoutX="23.0" layoutY="430.0" prefHeight="269.0" prefWidth="637.0">
+      <BarChart fx:id="barChartepairCount" layoutX="233.0" layoutY="430.0" prefHeight="269.0" prefWidth="637.0">
         <xAxis>
           <CategoryAxis side="BOTTOM" />
         </xAxis>
@@ -94,14 +96,14 @@
           <NumberAxis side="LEFT" />
         </yAxis>
       </BarChart>
-      <Label layoutX="31.0" layoutY="724.0" text="Low Stock Spare Parts">
+      <Label layoutX="241.0" layoutY="724.0" text="Low Stock Spare Parts">
          <font>
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <Line endX="561.0" endY="-7.0" layoutX="104.0" layoutY="393.0" startX="-89.0" startY="-7.0" />
-      <Line endX="561.0" endY="-7.0" layoutX="104.0" layoutY="723.0" startX="-89.0" startY="-7.0" />
-      <TableView fx:id="tblLowtockSpare" layoutX="30.0" layoutY="758.0" prefHeight="140.0" prefWidth="601.0">
+      <Line endX="561.0" endY="-7.0" layoutX="304.0" layoutY="393.0" startX="-89.0" startY="-7.0" />
+      <Line endX="561.0" endY="-7.0" layoutX="304.0" layoutY="723.0" startX="-89.0" startY="-7.0" />
+      <TableView fx:id="tblLowtockSpare" layoutX="240.0" layoutY="758.0" prefHeight="140.0" prefWidth="601.0">
          <columns>
             <TableColumn fx:id="colPartId" prefWidth="75.0" text="Part Id" />
             <TableColumn fx:id="colPartName" prefWidth="291.0" text="Part Name" />
@@ -113,5 +115,35 @@
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
+      <GridPane alignment="TOP_CENTER" gridLinesVisible="true" layoutX="-2.0" layoutY="81.0" prefHeight="838.0" prefWidth="207.0" style="-fx-background-color: #B1E5E6;">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="343.0" minWidth="10.0" prefWidth="205.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="166.0" minWidth="0.0" prefWidth="0.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="88.0" minHeight="10.0" prefHeight="33.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="110.0" minHeight="10.0" prefHeight="36.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="117.0" minHeight="10.0" prefHeight="39.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="152.0" minHeight="10.0" prefHeight="42.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="177.0" minHeight="10.0" prefHeight="44.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="101.0" minHeight="10.0" prefHeight="43.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="101.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Button mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="64.0" prefWidth="210.0" style="-fx-background-color: #B1E5E6;" text="Home" />
+            <Button layoutX="10.0" layoutY="171.0" mnemonicParsing="false" onAction="#btnRepairManagementOnAction" prefHeight="94.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Repair Management" GridPane.rowIndex="3" />
+            <Button layoutX="10.0" layoutY="211.0" mnemonicParsing="false" onAction="#btnSparepartsManagementOnAction" prefHeight="89.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Spare Parts Mangement" GridPane.rowIndex="4" />
+            <Button layoutX="10.0" layoutY="254.0" mnemonicParsing="false" onAction="#btnRepairPartsAllocationOnAction" prefHeight="94.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Repair Parts Allocation" GridPane.rowIndex="5" />
+            <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnFinalReportOnAction" prefHeight="83.0" prefWidth="211.0" style="-fx-background-color: #FEFAF3;" text="Final Report " GridPane.rowIndex="8" />
+            <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLogOutOnAction" prefHeight="77.0" prefWidth="206.0" style="-fx-background-color: #FF0000;" text="Log Out" textAlignment="CENTER" GridPane.rowIndex="9" />
+            <Button mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="96.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Invoice And Payment" GridPane.rowIndex="6" />
+            <Button layoutX="10.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnRepairHistoryOnAction" prefHeight="89.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Repair History" GridPane.rowIndex="7" />
+            <Button layoutX="10.0" layoutY="79.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake and register" GridPane.rowIndex="2" />
+            <Button layoutX="10.0" layoutY="13.0" mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="74.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Add Customer" GridPane.rowIndex="1" />
+         </children>
+      </GridPane>
    </children>
 </AnchorPane>
