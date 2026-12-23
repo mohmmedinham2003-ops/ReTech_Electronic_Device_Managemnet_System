@@ -50,12 +50,62 @@ public class RepairPartsAllocationPageController  {
     private TextField txtCustomerName111;
 
     @FXML
+    void btnAddCustomerOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
     void btnConfirmAllocation(ActionEvent event) {
 
     }
 
     @FXML
+    void btnDeviceIntakeAndRegisterOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnFinalReportOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnHomeOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnInvoiceAndPayamentOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnLogOutOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
     void btnRemoveSelectOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnRepairHistoryOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnRepairManagementOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnRepairPartsAllocationOnAction(ActionEvent event) {
+
+    }
+
+    @FXML
+    void btnSparepartsManagementOnAction(ActionEvent event) {
 
     }
 

@@ -104,8 +104,8 @@
             <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLogOutOnAction" prefHeight="81.0" prefWidth="203.0" style="-fx-background-color: #FF0000;" text="Log Out" textAlignment="CENTER" GridPane.rowIndex="9" />
             <Button mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="96.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Invoice And Payment" GridPane.rowIndex="6" />
             <Button layoutX="10.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnRepairHistoryOnAction" prefHeight="80.0" prefWidth="203.0" style="-fx-background-color: #FEFAF3;" text="Repair History" GridPane.rowIndex="7" />
-            <Button layoutX="10.0" layoutY="79.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake and register" GridPane.rowIndex="2" />
-            <Button layoutX="10.0" layoutY="13.0" mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="88.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Add Customer" GridPane.rowIndex="1" />
+            <Button layoutX="10.0" layoutY="79.0" mnemonicParsing="false" onAction="#btnDeviceIntakeAndRegisterOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake and register" GridPane.rowIndex="2" />
+            <Button layoutX="10.0" layoutY="13.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="88.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Add Customer" GridPane.rowIndex="1" />
          </children>
       </GridPane>
    </children>

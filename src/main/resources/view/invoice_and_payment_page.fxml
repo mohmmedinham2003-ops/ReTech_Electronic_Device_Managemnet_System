@@ -248,7 +248,7 @@
             <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnFinalReportOnAction" prefHeight="46.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Final Report " GridPane.rowIndex="8" />
             <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLogOutOnAction" prefHeight="106.0" prefWidth="225.0" style="-fx-background-color: #FF0000;" text="Log Out" textAlignment="CENTER" GridPane.rowIndex="9" />
             <Button layoutX="10.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnRepairHistoryOnAction" prefHeight="51.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Repair History" GridPane.rowIndex="7" />
-            <Button layoutX="10.0" layoutY="98.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="122.0" prefWidth="225.0" style="-fx-background-color: #FEFAF3;" text="Invoice &amp; Payment" GridPane.rowIndex="6" />
+            <Button layoutX="10.0" layoutY="98.0" mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="122.0" prefWidth="225.0" style="-fx-background-color: #FEFAF3;" text="Invoice &amp; Payment" GridPane.rowIndex="6" />
          </children>
       </GridPane>
    </children>
