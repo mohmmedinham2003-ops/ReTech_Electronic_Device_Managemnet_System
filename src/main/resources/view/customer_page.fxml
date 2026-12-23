@@ -14,30 +14,30 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../CSS/customer_page.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.customer.CustomerPageController">
    <children>
-      <AnchorPane prefHeight="400.0" prefWidth="732.0">
+      <AnchorPane prefHeight="839.0" prefWidth="1019.0">
          <children>
-            <Pane layoutX="-2.0" layoutY="-4.0" prefHeight="64.0" prefWidth="732.0" style="-fx-background-color: #83D7EA;">
+            <Pane layoutX="-6.0" layoutY="-2.0" prefHeight="64.0" prefWidth="1033.0" style="-fx-background-color: #83D7EA;">
                <children>
-                  <Text fill="#633772" layoutX="188.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Management Page" wrappingWidth="356.5234375">
+                  <Text fill="#633772" layoutX="331.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Management Page" wrappingWidth="356.5234375">
                      <font>
                         <Font size="25.0" />
                      </font>
                   </Text>
                </children>
             </Pane>
-            <TableView fx:id="tblCustomer" layoutX="334.0" layoutY="75.0" prefHeight="311.0" prefWidth="380.0">
+            <TableView fx:id="tblCustomer" layoutX="264.0" layoutY="315.0" prefHeight="464.0" prefWidth="721.0">
               <columns>
                 <TableColumn fx:id="colCustomerId" prefWidth="75.0" text="ID" />
-                <TableColumn fx:id="colFullName" prefWidth="75.0" text="Full Name" />
-                  <TableColumn fx:id="colEmail" prefWidth="75.0" text="Email" />
-                  <TableColumn fx:id="colPhoneNumber" prefWidth="92.0" text="Phone Number" />
-                  <TableColumn fx:id="colAddress" prefWidth="58.0" text="Address" />
+                <TableColumn fx:id="colFullName" prefWidth="118.0" text="Full Name" />
+                  <TableColumn fx:id="colEmail" prefWidth="109.0" text="Email" />
+                  <TableColumn fx:id="colPhoneNumber" prefWidth="176.0" text="Phone Number" />
+                  <TableColumn fx:id="colAddress" prefWidth="242.0" text="Address" />
               </columns>
             </TableView>
-            <GridPane layoutX="21.0" layoutY="74.0" prefHeight="133.0" prefWidth="262.0">
+            <GridPane layoutX="317.0" layoutY="95.0" prefHeight="133.0" prefWidth="365.0">
               <columnConstraints>
-                <ColumnConstraints hgrow="SOMETIMES" maxWidth="109.0" minWidth="10.0" prefWidth="101.0" />
-                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="151.0" minWidth="10.0" prefWidth="151.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="198.0" minWidth="10.0" prefWidth="198.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="151.0" minWidth="10.0" prefWidth="62.0" />
               </columnConstraints>
               <rowConstraints>
                 <RowConstraints maxHeight="50.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
@@ -56,11 +56,41 @@
                   <TextField fx:id="txtAddress" layoutX="119.0" layoutY="80.0" prefHeight="16.0" prefWidth="151.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
                </children>
             </GridPane>
-            <Button layoutX="21.0" layoutY="230.0" mnemonicParsing="false" onAction="#btnClearOnAction" text="Clear" />
-            <Button layoutX="96.0" layoutY="230.0" mnemonicParsing="false" onAction="#btnAddOnAction" text="Add" />
-            <Button layoutX="169.0" layoutY="230.0" mnemonicParsing="false" onAction="#btnUpdateOnAction" text="Update" />
-            <Button layoutX="241.0" layoutY="230.0" mnemonicParsing="false" onAction="#btnDeleteOnAction" text="Delete" />
+            <Button layoutX="367.0" layoutY="262.0" mnemonicParsing="false" onAction="#btnClearOnAction" text="Clear" />
+            <Button layoutX="442.0" layoutY="262.0" mnemonicParsing="false" onAction="#btnAddOnAction" text="Add" />
+            <Button layoutX="515.0" layoutY="262.0" mnemonicParsing="false" onAction="#btnUpdateOnAction" text="Update" />
+            <Button layoutX="587.0" layoutY="262.0" mnemonicParsing="false" onAction="#btnDeleteOnAction" text="Delete" />
          </children>
       </AnchorPane>
+      <GridPane alignment="TOP_CENTER" gridLinesVisible="true" layoutX="-4.0" layoutY="61.0" prefHeight="778.0" prefWidth="210.0" style="-fx-background-color: #B1E5E6;">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="343.0" minWidth="10.0" prefWidth="205.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="166.0" minWidth="0.0" prefWidth="0.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="88.0" minHeight="10.0" prefHeight="33.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="110.0" minHeight="10.0" prefHeight="36.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="117.0" minHeight="10.0" prefHeight="39.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="152.0" minHeight="10.0" prefHeight="42.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="177.0" minHeight="10.0" prefHeight="44.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="146.0" minHeight="10.0" prefHeight="51.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="101.0" minHeight="10.0" prefHeight="43.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="101.0" minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Button mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="64.0" prefWidth="210.0" style="-fx-background-color: #B1E5E6;" text="Home" />
+            <Button layoutX="10.0" layoutY="97.0" mnemonicParsing="false" onAction="#btnDeviceIntakeAndRegisterOnAction" prefHeight="39.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake And Register" GridPane.rowIndex="2" />
+            <Button layoutX="10.0" layoutY="37.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #FEFAF3;" text="Add Customer" GridPane.rowIndex="1" />
+            <Button layoutX="10.0" layoutY="171.0" mnemonicParsing="false" onAction="#btnRepairManagementOnAction" prefHeight="39.0" prefWidth="204.0" style="-fx-background-color: #B1E5E6;" text="Repair Management" GridPane.rowIndex="3" />
+            <Button layoutX="10.0" layoutY="211.0" mnemonicParsing="false" onAction="#btnSparepartsManagementOnAction" prefHeight="41.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Spare Parts Mangement" GridPane.rowIndex="4" />
+            <Button layoutX="10.0" layoutY="254.0" mnemonicParsing="false" onAction="#btnRepairPartsAllocationOnAction" prefHeight="51.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Repair Parts Allocation" GridPane.rowIndex="5" />
+            <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnFinalReportOnAction" prefHeight="46.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Final Report " GridPane.rowIndex="8" />
+            <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLogOutOnAction" prefHeight="67.0" prefWidth="208.0" style="-fx-background-color: #FF0000;" text="Log Out" textAlignment="CENTER" GridPane.rowIndex="9" />
+            <Button mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="51.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Invoice And Payment" GridPane.rowIndex="6" />
+            <Button layoutX="10.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnRepairHistoryOnAction" prefHeight="51.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Repair History" GridPane.rowIndex="7" />
+         </children>
+      </GridPane>
    </children>
 </AnchorPane>
