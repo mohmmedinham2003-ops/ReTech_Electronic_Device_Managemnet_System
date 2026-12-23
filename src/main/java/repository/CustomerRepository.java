@@ -49,7 +49,6 @@ public class CustomerRepository {
 
             customerList.add(row);
         }
-        session.close();
         return customerList;
     }
 }

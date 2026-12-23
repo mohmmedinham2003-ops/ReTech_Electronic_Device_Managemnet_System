@@ -76,7 +76,7 @@
             <Font size="13.0" />
          </font>
       </Label>
-      <Button layoutX="310.0" layoutY="574.0" mnemonicParsing="false" onAction="#btniewetailOnAction" prefHeight="33.0" prefWidth="250.0" style="-fx-background-color: #4688BD;" text="View Details" />
+      <Button layoutX="310.0" layoutY="574.0" mnemonicParsing="false" onAction="#btnViewDetailOnAction" prefHeight="33.0" prefWidth="250.0" style="-fx-background-color: #4688BD;" text="View Details" />
       <Button layoutX="771.0" layoutY="574.0" mnemonicParsing="false" onAction="#btnViewInvoice" prefHeight="33.0" prefWidth="250.0" style="-fx-background-color: #C5C598;" text="View Invoice" />
       <GridPane alignment="TOP_CENTER" gridLinesVisible="true" layoutX="1.0" layoutY="81.0" prefHeight="609.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;">
          <columnConstraints>
