@@ -56,7 +56,7 @@
       <Button layoutX="332.0" layoutY="120.0" mnemonicParsing="false" onAction="#btnAutoGenerateOnAction" prefHeight="32.0" prefWidth="153.0" text="Auto Generate Id" />
       <Pane layoutY="-1.0" prefHeight="71.0" prefWidth="1119.0" style="-fx-background-color: #83D7EA;">
          <children>
-            <Text fill="#633772" layoutX="375.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Spare Parts Managemnt" wrappingWidth="286.5234375">
+            <Text fill="#633772" layoutX="395.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Spare Parts Managemnt" wrappingWidth="286.5234375">
                <font>
                   <Font size="25.0" />
                </font>
