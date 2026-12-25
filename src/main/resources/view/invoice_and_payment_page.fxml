@@ -15,9 +15,9 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="864.0" prefWidth="1173.0" style="-fx-background-color: #9CB687;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.invoiceAndPayment.InvoiceAndPaymentPageController">
+<AnchorPane prefHeight="864.0" prefWidth="1132.0" style="-fx-background-color: #9CB687;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.invoiceAndPayment.InvoiceAndPaymentPageController">
    <children>
-      <Pane layoutY="-5.0" prefHeight="95.0" prefWidth="1178.0" style="-fx-background-color: #83D7EA;">
+      <Pane layoutY="-5.0" prefHeight="95.0" prefWidth="1155.0" style="-fx-background-color: #83D7EA;">
          <children>
             <Text fill="#633772" layoutX="436.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Invoice &amp; Payment Page" wrappingWidth="318.5234375">
                <font>
@@ -46,7 +46,7 @@
             <Font name="System Bold" size="18.0" />
          </font>
       </Label>
-      <Line endX="862.5" endY="-1.0" layoutX="291.0" layoutY="414.0" startX="-118.5" startY="-7.0" />
+      <Line endX="855.5" layoutX="291.0" layoutY="414.0" startX="-118.5" startY="-7.0" />
       <ComboBox fx:id="cmbRepairId" layoutX="192.0" layoutY="167.0" prefHeight="25.0" prefWidth="869.0" />
       <Label layoutX="194.0" layoutY="137.0" text="Select Ready For Collection Repair">
          <font>
@@ -249,6 +249,6 @@
             <Button layoutX="10.0" layoutY="98.0" mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="93.0" prefWidth="225.0" style="-fx-background-color: #FEFAF3;" text="Invoice &amp; Payment" GridPane.rowIndex="6" />
          </children>
       </GridPane>
-      <Line endX="860.5" endY="-7.0" layoutX="301.0" layoutY="664.0" startX="-118.5" startY="-7.0" />
+      <Line endX="846.5" endY="-7.0" layoutX="301.0" layoutY="664.0" startX="-118.5" startY="-7.0" />
    </children>
 </AnchorPane>
