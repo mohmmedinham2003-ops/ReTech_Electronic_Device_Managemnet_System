@@ -17,12 +17,12 @@ public class DeviceIntakeRepository {
         deviceIntakeEntity.setRepairId(deviceIntakeDto.getRepairId());
         deviceIntakeEntity.setCmbCustomerName(deviceIntakeDto.getCmbCustomerName());
         deviceIntakeEntity.setCmbDeviceType(deviceIntakeDto.getCmbDeviceType());
-        deviceIntakeEntity.setCmbBrand(deviceIntakeEntity.getCmbBrand());
+        deviceIntakeEntity.setCmbBrand(deviceIntakeDto.getCmbBrand());
         deviceIntakeEntity.setSerielNumber(deviceIntakeDto.getSerielNumber());
         deviceIntakeEntity.setReportedFault(deviceIntakeDto.getReportedFault());
         deviceIntakeEntity.setRecievedDate(deviceIntakeDto.getRecievedDate());
         deviceIntakeEntity.setCompletionDate(deviceIntakeDto.getCompletionDate());
-        deviceIntakeEntity.setAssignedTechnician(deviceIntakeEntity.getAssignedTechnician());
+        deviceIntakeEntity.setAssignedTechnician(deviceIntakeDto.getAssignedTechnician());
         deviceIntakeEntity.setServiceCharge(deviceIntakeDto.getServiceCharge());
 
         session.persist(deviceIntakeEntity);
