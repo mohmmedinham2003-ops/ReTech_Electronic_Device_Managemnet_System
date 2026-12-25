@@ -12,7 +12,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @ToString
 public class DeviceIntakeDto {
-    private String id;
+    private String repairId;
     private String cmbCustomerName;
     private String cmbDeviceType;
     private  String cmbBrand;

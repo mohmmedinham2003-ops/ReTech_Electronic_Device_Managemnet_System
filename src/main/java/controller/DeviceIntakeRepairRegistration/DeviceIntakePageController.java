@@ -2,13 +2,18 @@ package controller.DeviceIntakeRepairRegistration;
 
 import controller.scene.SceneManager;
 import dto.DeviceIntakeDto;
+import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.fxml.Initializable;
 import javafx.scene.control.*;
 import service.DeviceIntakeService;
 import service.impl.DeviceIntakeServiceImpl;
 
-public class DeviceIntakePageController {
+import java.net.URL;
+import java.util.ResourceBundle;
+
+public class DeviceIntakePageController implements Initializable {
     DeviceIntakeService deviceIntakeService = new DeviceIntakeServiceImpl();
 
     @FXML
@@ -44,7 +49,7 @@ public class DeviceIntakePageController {
     @FXML
     void btnRegisterRepairOnAction(ActionEvent event) {
         DeviceIntakeDto deviceIntakeDto = new DeviceIntakeDto();
-        deviceIntakeDto.setId(txtRepairId.getText());
+        deviceIntakeDto.setRepairId(txtRepairId.getText());
         deviceIntakeDto.setCmbCustomerName(cmbCustomerName.getValue());
         deviceIntakeDto.setCmbDeviceType(cmbDeviceType.getValue());
         deviceIntakeDto.setCmbBrand(cmbBrand.getValue());
@@ -55,7 +60,7 @@ public class DeviceIntakePageController {
         deviceIntakeDto.setAssignedTechnician(txtTechnician.getText());
         deviceIntakeDto.setServiceCharge(txtServiceCharge.getText());
 
-        if (deviceIntakeDto.getId() == null || deviceIntakeDto.getId().trim().isEmpty() ||
+        if (deviceIntakeDto.getRepairId() == null || deviceIntakeDto.getRepairId().trim().isEmpty() ||
                 deviceIntakeDto.getCmbCustomerName() == null || deviceIntakeDto.getCmbCustomerName().trim().isEmpty() ||
                 deviceIntakeDto.getCmbDeviceType() == null || deviceIntakeDto.getCmbDeviceType().trim().isEmpty()||
                 deviceIntakeDto.getCmbBrand() == null || deviceIntakeDto.getCmbBrand().trim().isEmpty()||
@@ -83,7 +88,8 @@ public class DeviceIntakePageController {
 
     @FXML
     void btnAuoGenerateOnAction(ActionEvent event) {
-
+       String repairId = deviceIntakeService.generateRepairId();
+       txtRepairId.setText(repairId);
     }
 
     @FXML
@@ -147,5 +153,39 @@ public class DeviceIntakePageController {
     void btnSparepartsManagementOnAction(ActionEvent event) {
         SceneManager.switchPage("/view/spare_parts_management_page.fxml");
     }
+    public void loadCustomer(){
+        ObservableList<String> customer = deviceIntakeService.loadCustomer();
+        cmbCustomerName.setItems(customer);
+    }
 
+    @Override
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        loadCustomer();
+
+        cmbDeviceType.getItems().addAll(
+                "Laptop",
+                "Desktop",
+                "Mobile Phone",
+                "Tablet",
+                "Printer"
+        );
+
+        cmbBrand.getItems().addAll(
+                "Apple",
+                "Samsung",
+                "Dell",
+                "HP",
+                "Lenovo",
+                "Asus",
+                "Acer",
+                "MSI",
+                "Huawei",
+                "Xiaomi",
+                "Oppo",
+                "Vivo",
+                "Sony",
+                "Toshiba",
+                "Microsoft"
+        );
+    }
 }
