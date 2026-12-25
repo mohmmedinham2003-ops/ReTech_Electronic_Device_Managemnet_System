@@ -48,7 +48,7 @@
             <DatePicker fx:id="dtpToDate" layoutX="6.0" layoutY="29.0" />
          </children>
       </Pane>
-      <Button layoutX="246.0" layoutY="205.0" mnemonicParsing="false" onAction="#btniewetailOnAction" prefHeight="33.0" prefWidth="568.0" style="-fx-background-color: #4688BD;" text="View Details" />
+      <Button layoutX="246.0" layoutY="205.0" mnemonicParsing="false" onAction="#btnViewDetailOnAction" prefHeight="33.0" prefWidth="568.0" style="-fx-background-color: #4688BD;" text="View Details" />
       <Line endX="561.0" endY="-7.0" layoutX="304.0" layoutY="263.0" startX="-89.0" startY="-7.0" />
       <Label layoutX="241.0" layoutY="99.0" text="Dare Range">
          <font>
@@ -81,6 +81,11 @@
                   <Font size="13.0" />
                </font>
             </Label>
+            <Label fx:id="lblTotalRevenue" layoutX="39.0" layoutY="25.0" text="Revenue Summary">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
          </children>
       </Pane>
       <Label layoutX="251.0" layoutY="393.0" text="Repair Count By Status">
@@ -110,11 +115,6 @@
             <TableColumn fx:id="colStock" prefWidth="234.0" text="Stock" />
          </columns>
       </TableView>
-      <Label fx:id="lblTotalRevenue" layoutX="411.0" layoutY="327.0" text="Revenue Summary">
-         <font>
-            <Font name="System Bold" size="18.0" />
-         </font>
-      </Label>
       <GridPane alignment="TOP_CENTER" gridLinesVisible="true" layoutX="-2.0" layoutY="81.0" prefHeight="838.0" prefWidth="207.0" style="-fx-background-color: #B1E5E6;">
          <columnConstraints>
             <ColumnConstraints hgrow="SOMETIMES" maxWidth="343.0" minWidth="10.0" prefWidth="205.0" />
@@ -141,8 +141,8 @@
             <Button layoutX="10.0" layoutY="302.0" mnemonicParsing="false" onAction="#btnLogOutOnAction" prefHeight="77.0" prefWidth="206.0" style="-fx-background-color: #FF0000;" text="Log Out" textAlignment="CENTER" GridPane.rowIndex="9" />
             <Button mnemonicParsing="false" onAction="#btnInvoiceAndPayamentOnAction" prefHeight="96.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Invoice And Payment" GridPane.rowIndex="6" />
             <Button layoutX="10.0" layoutY="495.0" mnemonicParsing="false" onAction="#btnRepairHistoryOnAction" prefHeight="89.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Repair History" GridPane.rowIndex="7" />
-            <Button layoutX="10.0" layoutY="79.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake and register" GridPane.rowIndex="2" />
-            <Button layoutX="10.0" layoutY="13.0" mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="74.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Add Customer" GridPane.rowIndex="1" />
+            <Button layoutX="10.0" layoutY="79.0" mnemonicParsing="false" onAction="#btnDeviceIntakeAndRegisterOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake and register" GridPane.rowIndex="2" />
+            <Button layoutX="10.0" layoutY="13.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="74.0" prefWidth="203.0" style="-fx-background-color: #B1E5E6;" text="Add Customer" GridPane.rowIndex="1" />
          </children>
       </GridPane>
    </children>

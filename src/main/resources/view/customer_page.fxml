@@ -82,7 +82,7 @@
          <children>
             <Button mnemonicParsing="false" onAction="#btnHomeOnAction" prefHeight="64.0" prefWidth="210.0" style="-fx-background-color: #B1E5E6;" text="Home" />
             <Button layoutX="10.0" layoutY="97.0" mnemonicParsing="false" onAction="#btnDeviceIntakeAndRegisterOnAction" prefHeight="39.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Device Intake And Register" GridPane.rowIndex="2" />
-            <Button layoutX="10.0" layoutY="37.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="77.0" prefWidth="205.0" style="-fx-background-color: #FEFAF3;" text="Add Customer" GridPane.rowIndex="1" />
+            <Button layoutX="10.0" layoutY="37.0" mnemonicParsing="false" onAction="#btnAddCustomerOnAction" prefHeight="72.0" prefWidth="211.0" style="-fx-background-color: #FEFAF3;" text="Add Customer" GridPane.rowIndex="1" />
             <Button layoutX="10.0" layoutY="171.0" mnemonicParsing="false" onAction="#btnRepairManagementOnAction" prefHeight="39.0" prefWidth="204.0" style="-fx-background-color: #B1E5E6;" text="Repair Management" GridPane.rowIndex="3" />
             <Button layoutX="10.0" layoutY="211.0" mnemonicParsing="false" onAction="#btnSparepartsManagementOnAction" prefHeight="41.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Spare Parts Mangement" GridPane.rowIndex="4" />
             <Button layoutX="10.0" layoutY="254.0" mnemonicParsing="false" onAction="#btnRepairPartsAllocationOnAction" prefHeight="51.0" prefWidth="205.0" style="-fx-background-color: #B1E5E6;" text="Repair Parts Allocation" GridPane.rowIndex="5" />
